@@ -1,0 +1,50 @@
+<brp:AanvraagPersoonResponse xmlns:brp="http://bkwi.nl/SuwiML/Diensten/BRPDossierPersoonGSD/v0200">
+    <ClientSuwi>
+
+        <!-- 's-Hertogenbosch scenario A: normal address, 2 residents in the bewoning mock
+             (co-resident: Sanne Bossche, bsn 796000037). Real BAG address, fictitious person. -->
+        <Voornamen>Bram</Voornamen>
+        <SignificantDeelVanDeAchternaam>Bossche</SignificantDeelVanDeAchternaam>
+        <Geboortedat>19850312</Geboortedat>
+        <Burgerservicenr>796000001</Burgerservicenr>
+        <CdBrpGegevensGeheim>0</CdBrpGegevensGeheim>
+        <ANr>7960000011</ANr>
+        <AanduidingNaamgebruik>1</AanduidingNaamgebruik>
+        <Geslacht>1</Geslacht>
+        <CdGeboortegemeente>0796</CdGeboortegemeente>
+        <Geboorteland>6030</Geboorteland>
+
+        <GeldigheidGegevensPersoon>
+            <DatGeldigheidGegevens>19850312</DatGeldigheidGegevens>
+        </GeldigheidGegevensPersoon>
+
+        <Nationaliteit>
+            <CdNationaliteit>0001</CdNationaliteit>
+            <GeldigheidGegevensNationaliteit>
+                <DatGeldigheidGegevens>19850312</DatGeldigheidGegevens>
+            </GeldigheidGegevensNationaliteit>
+        </Nationaliteit>
+
+        <DomicilieAdres>
+            <Postcd>5211MG</Postcd>
+            <Woonplaatsnaam>'s-Hertogenbosch</Woonplaatsnaam>
+            <Straatnaam>Hinthamerstraat</Straatnaam>
+            <NaamOpenbareRuimte>Hinthamerstraat</NaamOpenbareRuimte>
+            <Huisnr>67</Huisnr>
+            <IdentificatiecdVerblijfplaats>0796010001041621</IdentificatiecdVerblijfplaats>
+            <IdentificatiecdNraanduiding>0796200001041620</IdentificatiecdNraanduiding>
+        </DomicilieAdres>
+
+        <AangifteAdreshoudingBrp>
+            <CdGemeenteVanInschrijving>0796</CdGemeenteVanInschrijving>
+            <DatVanInschrijvingBijGemeente>20150101</DatVanInschrijvingBijGemeente>
+            <DatBAdreshoudingBrp>20150101</DatBAdreshoudingBrp>
+        </AangifteAdreshoudingBrp>
+
+        <InschrijvingsgegevensBrp>
+            <CdGemeenteWaarPkZichBevindt>0796</CdGemeenteWaarPkZichBevindt>
+            <CdPkVolledigGeconverteerd>P</CdPkVolledigGeconverteerd>
+        </InschrijvingsgegevensBrp>
+
+    </ClientSuwi>
+</brp:AanvraagPersoonResponse>

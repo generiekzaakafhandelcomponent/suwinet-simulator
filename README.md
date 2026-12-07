@@ -123,6 +123,20 @@ Abbreviations: IKV = UWV Inkomsten, WV = UWV Werknemersverzekeringen, Stufi = DU
 
 Files ending in `-request.xml`, `_old.xml` or `_20240710.xml` are not served by a BSN lookup. They are example requests or old versions.
 
+### 's-Hertogenbosch test persons (BSN 796xxxxxx)
+
+BRP-only persons with a current address in 's-Hertogenbosch (gemeentecode 0796). The addresses and BAG IDs are real
+BAG addresses that match the 's-Hertogenbosch data in `bag-api-simulator` and the bewoning mock; the persons are fictitious.
+No partner, children or address history.
+
+| Scenario | BSN | Name | Born | Address | AOI (verblijfplaats) | Nummeraanduiding | Since |
+|---|---|---|---|---|---|---|---|
+| A: normal address, 2 residents | 796000001 | Bram Bossche (m) | 1985-03-12 | Hinthamerstraat 67, 5211MG | 0796010001041621 | 0796200001041620 | 2015-01-01 |
+| B: veel-bewoners address | 796000013 | Lotte Onderwijs (f) | 2001-09-23 | Onderwijsboulevard 215, 5223DE | 0796010000313787 | 0796200000313786 | 2020-09-01 |
+| C: address in BAG, no residents | 796000025 | Femke Markt (f) | 1979-04-14 | Markt 1, 5211JV | 0796010000330577 | 0796200000330576 | 2018-06-01 |
+
+Scenario C is a deliberate mismatch: BRP says Femke lives at Markt 1, but the bewoning mock has nobody registered there.
+
 ### Life-situation test scenarios (BSN 7000xxxxx)
 
 Each scenario gives a consistent picture across services for the same person. Reference date: 2026-11-23.
