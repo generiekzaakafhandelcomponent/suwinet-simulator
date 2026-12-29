@@ -92,6 +92,7 @@ Abbreviations: IKV = UWV Inkomsten, WV = UWV Werknemersverzekeringen, Stufi = DU
 | 999997051 | Alma Milena de Lata Vishwanathan lyer | BRP, DUO, Stufi, Kadaster, SVB (AOW, AIO), IKV | Long name, residence permit (verblijfstitel) |
 | 999992879 / 999993355 | Lonneke Smit / Jan-Kees Brouwers (Utrecht) | 999992879: BRP, DUO (university), Stufi, RDW (PL986X, B758LZ); 999993355: BRP | Couple, both with **secret data** (geheim 7), child 999994487 |
 | 999990238 | Stephanie Bruinhard (Utrecht) | BRP, Bijstand, RDW (853PML2), IKV | One child |
+| 999996769 | Marijke Postma (Den Haag) | BRP, IKV | BRP + UWV, **one employer without an address** (`FeitelijkAdresAeh` absent, intentional) and one with an address |
 | 999999990 | Willeke de Bruijn | BRP, Bijstand | Bijstand returns an **FWI error** (`FWI0001` technical error); BRP has secret data (geheim 7) |
 | 123456782 | Antoine van der Aa | BRP, RDW (MH74DZ) | |
 
@@ -116,7 +117,7 @@ Abbreviations: IKV = UWV Inkomsten, WV = UWV Werknemersverzekeringen, Stufi = DU
 
 | Service | Keys | Notes |
 |---|---|---|
-| IKV only | 768510338, 777777770, 999996769 | Income histories without other data |
+| IKV only | 768510338, 777777770 | Income histories without other data |
 | UWV Inkomsten DigitaleDiensten | 112233454 | |
 | RDW KentekenInfo | 0118SK (oldtimer), 7TPR98 (code vehicle absent), 0541AB, 16ZDLX, 32PNL1, 853PML2, B758LZ, FR23QW, HK12HK, LL11LL, LS89KP, MH74DZ, MT12GH, NK45TR, NU11LL, PL986X, PR90TS | |
 | Kadaster ObjectInfo | 0277/12051, 0344/12873, 0344/13902, 0344/41562, 0344/41563, 0363/12846, 0363/21845, 0363/21846, 0363/23110, 0363/23111, 0518/2545, 0518/38217, 0518/39218, 0633/2535, 1189/11482, 1189/43970, 1189/43980 | 0881/2839 contains a stored SOAP Fault envelope |
